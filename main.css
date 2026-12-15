@@ -1,0 +1,31 @@
+*{box-sizing:border-box;margin:0}
+html,body,#stage{width:100%;height:100%;overflow:hidden;overscroll-behavior:none}
+body{font:15px/1.4 system-ui,sans-serif;color:#f1ecdc;background:#0a1020}
+canvas{display:block;touch-action:none}
+#ui{position:fixed;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.menu,.panel,header,footer{pointer-events:auto;background:#0b1426ee;border:1px solid #b8945266}
+.menu,.panel{position:absolute;display:flex;flex-direction:column;gap:10px;padding:24px;max-height:94%;overflow:auto}
+.menu{left:4%;top:50%;translate:0 -50%;width:min(330px,92%)}
+.panel{left:50%;top:50%;translate:-50% -50%;width:min(380px,92%)}
+h1,h2{font-family:Georgia,serif;font-weight:400;color:#d8b870}h1{font-size:44px}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;background:#14213a;border:1px solid #b8945266;cursor:pointer}
+button:hover,button:focus-visible{border-color:#d8b870}
+.primary{background:#0d5c43}
+.menu div{display:flex;gap:8px}.menu div button{flex:1}
+input:not([type=range]){display:block;width:100%;padding:10px;background:#050a14;border:1px solid #b8945266}
+input[type=range],progress{width:100%;accent-color:#b89452}
+header,footer{position:absolute;left:8px;right:8px;display:flex;align-items:center;gap:12px;padding:8px 12px}
+header{top:max(8px,env(safe-area-inset-top))}footer{bottom:max(8px,env(safe-area-inset-bottom));flex-wrap:wrap}
+header>div{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+small{display:block;opacity:.7}.status{text-align:center}.turn{border-left:3px solid #d8b870;padding-left:8px}
+footer label{flex:1;min-width:180px}
+@media(max-height:480px){.menu{gap:6px;padding:12px}h1{font-size:28px}footer small{display:none}header,footer{padding:4px 8px}}
+pre{position:absolute;left:8px;top:80px;font:11px monospace;color:#fd0}
+footer label{min-width:130px}
+header>div{white-space:normal}@media(max-width:500px){header{font-size:12px;gap:6px}}
+body{touch-action:none;user-select:none}
+#spin{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#cfc9b4);position:relative;touch-action:none;cursor:crosshair}
+#spin i{position:absolute;left:50%;top:50%;width:12px;height:12px;translate:-50% -50%;border-radius:50%;background:#b3261e;pointer-events:none}
+th,td{padding:2px 8px;text-align:left;font-weight:400}
+footer button{min-height:52px;min-width:88px}
